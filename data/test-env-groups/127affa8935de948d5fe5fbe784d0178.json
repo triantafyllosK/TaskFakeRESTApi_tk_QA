@@ -1,0 +1,1 @@
+{"id":"127affa8935de948d5fe5fbe784d0178","fullName":"books/create-book.spec.ts › POST /api/v1/Books › POST /Books accepts a negative pageCount","name":"POST /Books accepts a negative pageCount","status":"passed","testResultsByEnv":{"default":"fb23cec3ebd9e6e025cf99e0af247d8a"}}

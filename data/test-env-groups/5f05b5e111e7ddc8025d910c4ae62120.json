@@ -1,0 +1,1 @@
+{"id":"5f05b5e111e7ddc8025d910c4ae62120","fullName":"books/create-book.spec.ts › POST /api/v1/Books › POST /Books accepts Int32.MaxValue pageCount and rejects Int32 overflow","name":"POST /Books accepts Int32.MaxValue pageCount and rejects Int32 overflow","status":"passed","testResultsByEnv":{"default":"38fc432f8eb27f8e2ee5a76fa7a97d0f"}}
